@@ -89,6 +89,7 @@ For more details, please refer to our 📄[survey paper](https://github.com/Eric
 | MintVid | [Dataset](https://www.modelscope.cn/datasets/EricTanh/MintVid) | ~3.7k | Jimeng 3.0, Seedance 1.0, Kling 2.5, Sora 2, OmniAvatar, et al. (9 total) | Yes | Yes | No | General, facial, and fact-based |
 | AIGVDBench | [Dataset](https://huggingface.co/datasets/AIGVDBench/AIGVDBench) | >440k | Sora, Kling, Gen-3, Luma, Pika, Vidu, et al. (11 total) | Yes | Yes | No | 31 SOTA models, attribute-balanced |
 | EA-Video | [Paper](https://arxiv.org/abs/2602.17260) | 130k | RealMotion2, Hailuo, Seedance, Mochi, Gen3, Luma, Vidu, Gen4, et al. (14 total) | Yes | No | No | Large-scale, latest commercial generators |
+| CoCoVideo-26K | [Dataset](https://github.com/DonoToT/CoCoVideo) | 26k | Jimeng, Hailuo, Luma, Runway, Seedance, Veo, Kling, Pika, Vidu, Sora, et al. (13 total) | Yes | Yes | No | Contrastive commercial-model benchmark with aligned real-fake pairs |
 
 ### Explainable / Grounded Benchmarks
 
@@ -102,6 +103,7 @@ For more details, please refer to our 📄[survey paper](https://github.com/Eric
 | ViF-Bench | [Dataset](https://joeleelyf.github.io/Skyra/) | ~4.5k | LTX-Video, Sora-2, Kling-v1, Gen4-Turbo, Hailuo, et al. (10 total) | Yes | Yes | Yes | Grounded artifact reasoning test split |
 | DeepTraceReward | [Dataset](https://huggingface.co/datasets/DeeptraceReward/RewardData) | 6.6k | - (reward dataset without unseen split) | Yes | Yes | Yes | Human-perceived fakeness with localized evidence supervision |
 | VidGuard-R1 | [Dataset](https://github.com/kyoungjunpark/VidGuard-R1) | 140k | Sora, Gen-2, SVD, MuseV, Mora, et al. (14 total) | Yes | Yes | Yes | Standardized metadata for CoT/RL training |
+| Artifact-Bench | [Dataset](https://github.com/FrankYang-17/Artifact-Bench) | 1.35k | Veo, Kling, Wan, LTX, HunyuanVideo, et al. | No | Yes | Yes | MLLM evaluation for detection, realism comparison, and fine-grained artifact diagnosis |
 
 ### Specialized / Robustness / Multimodal Benchmarks
 
@@ -112,6 +114,8 @@ For more details, please refer to our 📄[survey paper](https://github.com/Eric
 | MVAD | [Dataset](https://huggingface.co/datasets/mengxuebobo/MVAD) | 205k | Kling 2.1, Sora 2, Veo 3, et al. (6 total) | Yes | No | No | Comprehensive multimodal video-audio forgery dataset |
 | RobustSora | [Paper](https://arxiv.org/abs/2512.10248) | 6.5k | Sora, Sora 2, Pika, Open-Sora 2, Kling (de-watermarked / spoofed) | No | Yes | No | Watermark robustness benchmark |
 | Video Reality Test | [Dataset](https://video-reality-test.github.io/) | ~1.2k | Veo 3.1-Fast, Sora 2, Wan2.2, HunyuanVideo, OpenSora-v2, et al. (7 total) | Yes | Yes | No | ASMR-sourced benchmark for audio-visual realism judgment |
+| ActivityForensics | [Dataset](https://activityforensics.github.io) | >6k forged segments | Wan, Scifi, FCVG, Vidu, VACE, LTX | Yes | No | No | Activity-level temporal forgery localization with intra-domain, cross-domain, and open-world protocols |
+| EVID-Bench | [Paper](https://arxiv.org/abs/2606.04098) | 222 | AI generation, single-source editing, multi-source editing | No | Yes | No | Search-grounded video misinformation detection via cross-video evidence comparison |
 
 ---
 
@@ -123,6 +127,10 @@ For more details, please refer to our 📄[survey paper](https://github.com/Eric
 
 | Title | Venue & Year | Subtype | Keywords | Code / Resource |
 | --- | --- | --- | --- | --- |
+| [ReConFuse: Reconstruction-Error Guided Semantic Fusion for AI-Generated Video Detection](https://arxiv.org/abs/2606.04706) | arXiv 2026 | Reconstruction error-based | WF-VAE reconstruction error, semantic fusion, Mamba temporal modeling | N/A |
+| [Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale](https://openreview.net/pdf?id=XD43lfRCg6) | ICLR 2026 | Native-scale artifact preservation | Variable spatial resolutions, Qwen2.5-VL ViT, high-frequency forgery traces | N/A |
+| [Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods](https://arxiv.org/abs/2603.15026) | CVPR 2026 | Training-free likelihood modeling | STALL, spatial-temporal likelihoods, real-data statistics, ComGenVid | [Project](https://omerbenhayun.github.io/stall-video) |
+| [Detecting AI-Generated Videos with Spiking Neural Networks](https://arxiv.org/abs/2605.05895) | arXiv 2026 | Spike-driven temporal residuals | MAST, SNNs, multi-channel temporal residuals, semantic trajectory compactness | N/A |
 | [EA-Swin: An Embedding-Agnostic Swin Transformer for AI-Generated Video Detection](https://arxiv.org/abs/2602.17260) | arXiv 2026 | Implicit temporal sequence modeling | Factorized spatiotemporal attention, temporal window shift | N/A |
 | [Video Forgery Detection with Optical Flow Residuals and Spatial-Temporal Consistency](https://arxiv.org/abs/2508.00397) | arXiv 2025 | Optical flow residuals | Second-order motion derivatives, localized temporal noise | N/A |
 | [Seeing What Matters: Generalizable AI-Generated Video Detection with Forensic-Oriented Augmentation](https://arxiv.org/abs/2506.16802) | NeurIPS 2025 | Spectral / wavelet forensics | WaveRep, diagonal mid-high frequencies, benchmark alias `Corvi's method` | [GitHub](https://github.com/grip-unina/WaveRep-SyntheticVideoDetection) |
@@ -148,6 +156,7 @@ For more details, please refer to our 📄[survey paper](https://github.com/Eric
 
 | Title | Venue & Year | Subtype | Keywords | Code / Resource |
 | --- | --- | --- | --- | --- |
+| [CMTA: Leveraging Cross-Modal Temporal Artifacts for Generalizable AI-Generated Video Detection](https://arxiv.org/abs/2605.00630) | arXiv 2026 | Cross-modal semantic alignment | Cross-modal temporal artifacts, BLIP captions, CLIP visual-textual trajectories | [GitHub](https://github.com/hwang-cs-ime/CMTA) |
 | [VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning](https://arxiv.org/abs/2602.08828) | arXiv 2026 | Perception-pretext RL | Fact-based reasoning, perception pretext RL, MintVid | [GitHub](https://github.com/EricTan7/VideoVeritas) |
 | [Your One-Stop Solution for AI-Generated Video Detection](https://arxiv.org/abs/2601.11035) | arXiv 2026 | Visual CoT / evaluation | Unified zero-shot pipeline, same paper also introduces AIGVDBench | [GitHub](https://github.com/LongMa-2025/AIGVDBench) |
 | [Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning](https://arxiv.org/abs/2512.15693) | CVPR 2026 | RL-driven grounded reasoning | Cold-start SFT + RL, timestamped and boxed evidence, benchmark alias `Skyra-RL(7B)` | [GitHub](https://github.com/JoeLeelyf/Skyra) |
